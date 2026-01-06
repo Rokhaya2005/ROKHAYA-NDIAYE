@@ -42,6 +42,7 @@
                         <td><?php echo $ut["password"]?></td>
                          <td><?php echo $ut["role"]?></td>
                 <td>
+                <button class="affiche"><a href="inscription_admin.php?idc=<?php echo $ut["id"]; ?>">Supprimer</a></button>
                 <button class="affiche1"><a href="modifier_utilisateur.php?idcs=<?php echo $ut["id"]; ?>">Modifier</a></button>  
     </td>
                         </tr>       
